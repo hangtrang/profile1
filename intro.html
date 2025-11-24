@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hạng A Tráng - Web Developer</title>
+    <!-- Font Awesome cho các icon -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    
+</head>
+<body>
+
+    <!-- NAVIGATION -->
+    <nav>
+        <div class="logo">Hạng A Tráng.</div>
+        <ul class="nav-links">
+            <li><a href="#home">Trang chủ</a></li>
+            <li><a href="#about">Về tôi</a></li>
+            <li><a href="#skills">Kỹ năng</a></li>
+            <li><a href="#projects">Dự án</a></li>
+            <li><a href="#contact">Liên hệ</a></li>
+        </ul>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Xin chào, tôi là <span>Hạng A Tráng</span></h1>
+            <p>Lập trình viên Web | Designer | Freelancer</p>
+            <a href="#contact" class="btn">Liên hệ tôi</a>
+        </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="about">
+        <div class="about-img">
+            <!-- Ảnh đại diện -->
+            <img src="img/3.jpg" alt="Ảnh đại diện">
+        </div>
+        <div class="about-text">
+            <h2 class="section-title">Về bản thân tôi</h2>
+            <p>Tôi là một lập trình viên đam mê công nghệ với hơn 3 năm kinh nghiệm trong việc xây dựng các website thân thiện với người dùng. Tôi luôn tìm tòi học hỏi những công nghệ mới để tối ưu hóa sản phẩm.</p>
+            <br>
+            <p>Ngoài công việc, tôi thích đọc sách, chạy bộ và tham gia các cộng đồng mã nguồn mở.</p>
+        </div>
+    </section>
+
+    <!-- SKILLS SECTION -->
+    <section id="skills" class="skills">
+        <h2 class="section-title">Kỹ năng chuyên môn</h2>
+        <div class="skills-grid">
+            <div class="skill-card">
+                <i class="fab fa-html5"></i>
+                <h3>HTML5</h3>
+            </div>
+            <div class="skill-card">
+                <i class="fab fa-css3-alt"></i>
+                <h3>CSS3</h3>
+            </div>
+            <div class="skill-card">
+                <i class="fab fa-js"></i>
+                <h3>JavaScript</h3>
+            </div>
+            <div class="skill-card">
+                <i class="fab fa-react"></i>
+                <h3>ReactJS</h3>
+            </div>
+            <div class="skill-card">
+                <i class="fab fa-python"></i>
+                <h3>Python</h3>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROJECTS SECTION -->
+    <section id="projects" class="projects">
+        <h2 class="section-title">Dự án tiêu biểu</h2>
+        <div class="project-grid">
+            <!-- Project 1 -->
+            <div class="project-card">
+                <img src="img/ai.png" alt="Dự án 1">
+                <div class="project-info">
+                    <h3>Website Bán Hàng</h3>
+                    <p>Xây dựng giao diện trang chủ và trang thanh toán cho shop thời trang.</p>
+                    <br>
+                    <a href="#" style="color: var(--primary-color);">Xem chi tiết &rarr;</a>
+                </div>
+            </div>
+            <!-- Project 2 -->
+            <div class="project-card">
+                <img src="img/ai.png" alt="Dự án 2">
+                <div class="project-info">
+                    <h3>App Quản lý Công việc</h3>
+                    <p>Ứng dụng To-Do list sử dụng ReactJS và LocalStorage.</p>
+                    <br>
+                    <a href="#" style="color: var(--primary-color);">Xem chi tiết &rarr;</a>
+                </div>
+            </div>
+            <!-- Project 3 -->
+            <div class="project-card">
+                <img src="img/ai.png" alt="Dự án 3">
+                <div class="project-info">
+                    <h3>Blog Cá Nhân</h3>
+                    <p>Blog chia sẻ kiến thức lập trình với WordPress.</p>
+                    <br>
+                    <a href="#" style="color: var(--primary-color);">Xem chi tiết &rarr;</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <!-- CONTACT SECTION (Đã nâng cấp) -->
+    <section id="contact" class="contact">
+        <h2 class="section-title">Liên hệ với tôi</h2>
+        <p>Hãy để lại lời nhắn, tôi sẽ phản hồi sớm nhất có thể.</p>
+        
+        <!-- FORM BẮT ĐẦU TỪ ĐÂY -->
+        <div class="contact-form-container">
+            <form action="https://formspree.io/f/mzzqdwld" method="POST">
+                
+                <!-- Ô nhập Email người gửi -->
+                <div class="form-group">
+                    <input type="email" name="email" placeholder="Email của bạn" required>
+                </div>
+                
+                <!-- Ô nhập nội dung -->
+                <div class="form-group">
+                    <textarea name="message" rows="5" placeholder="Nội dung tin nhắn" required></textarea>
+                </div>
+
+                <!-- Nút gửi -->
+                <button type="submit" class="btn-submit">Gửi Tin Nhắn</button>
+            </form>
+        </div>
+        <!-- FORM KẾT THÚC -->
+
+        <div class="social-icons">
+            <a href="#"><i class="fab fa-facebook"></i></a>
+            <a href="#"><i class="fab fa-github"></i></a>
+            <a href="#"><i class="fab fa-linkedin"></i></a>
+        </div>
+    </section>
+    <!-- FOOTER -->
+    <footer>
+        <p>&copy; 2025 Hạng A Tráng. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
